@@ -165,7 +165,7 @@
       const clean=value=>String(value||"").trim();
       const name=clean(fields.get("name")),company=clean(fields.get("company")),service=clean(fields.get("service")),timing=clean(fields.get("timing")),description=clean(fields.get("description"));
       if(!name||!service||!description)return;
-      const message=["Olá! Conheci a Studio pelo site e gostaria de solicitar um orçamento.","","*Nome:* "+name,company?"*Empresa:* "+company:null,"*Solução de interesse:* "+service,timing?"*Prazo:* "+timing:null,"*Sobre o projeto:* "+description].filter(part=>part!==null).join("\\n");
+      const message=["Olá! Conheci a Studio pelo site e gostaria de solicitar um orçamento.","","*Nome:* "+name,company?"*Empresa:* "+company:null,"*Solução de interesse:* "+service,timing?"*Prazo:* "+timing:null,"*Sobre o projeto:* "+description].filter(part=>part!==null).join("\n");
       window.location.href="https://wa.me/5547991121105?text="+encodeURIComponent(message);
     });
     if("IntersectionObserver" in window){
